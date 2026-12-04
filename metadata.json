@@ -1,0 +1,6 @@
+{
+  "name": "Kinetix Engineering Studio",
+  "description": "Autonomous AI mechanical engineering, parametric CAD, numerical simulation, design optimization, and manufacturing documentation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

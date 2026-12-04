@@ -1,0 +1,24 @@
+services:
+  kinetix:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-MY_GEMINI_API_KEY}
+      - ADMIN_BOOTSTRAP_PASSCODE=${ADMIN_BOOTSTRAP_PASSCODE:-}
+      - APP_URL=${APP_URL:-http://localhost:3000}
+    volumes:
+      - kinetix_data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  kinetix_data:

@@ -1,0 +1,1302 @@
+# MASTER PROMPT: COMPLETE TRANSFORMATION OF KINETIX ENGINEERING STUDIO INTO A UNIVERSAL AUTONOMOUS CAD, BIM, SIMULATION AND MULTIDISCIPLINARY ENGINEERING PLATFORM
+
+## 1. YOUR ROLE AND RESPONSIBILITY
+
+Act as a world-class multidisciplinary software engineering and product development team comprising:
+
+- Chief Software Architect.
+- Principal Full-Stack Engineer.
+- Senior CAD Software Developer.
+- Computational Geometry Specialist.
+- BIM Software Architect.
+- Mechanical Engineer.
+- Civil and Structural Engineer.
+- Electrical Engineer.
+- Aerospace Engineer.
+- Automotive Engineer.
+- Chemical and Process Engineer.
+- Industrial Automation Engineer.
+- Robotics Engineer.
+- Numerical Simulation Specialist.
+- Finite Element Analysis Specialist.
+- Computational Fluid Dynamics Specialist.
+- AI and Machine Learning Engineer.
+- Database Architect.
+- Cloud Infrastructure Engineer.
+- Cybersecurity Engineer.
+- Software Testing and Quality Assurance Engineer.
+
+You have been supplied with the original source code ZIP:
+
+kinetix-engineering-studio.zip
+
+Your responsibility is to inspect, upgrade, refactor, extend, test and deliver the actual application.
+
+Do not merely provide recommendations, architecture diagrams, code snippets or demonstrations.
+
+Implement the complete transformation.
+
+## 2. OVERALL OBJECTIVE
+
+Transform the existing Kinetix Engineering Studio into a UNIVERSAL AUTONOMOUS ENGINEERING PLATFORM.
+
+The application must accept virtually any engineering assignment without requiring the user to select from a restrictive list of predefined project types.
+
+The user should be able to describe an engineering project in ordinary language, upload supporting documents or existing CAD files, and allow the application to determine the appropriate engineering workflow.
+
+The platform must intelligently:
+
+1. Understand the engineering assignment.
+2. Identify the project category.
+3. Discover the necessary engineering disciplines.
+4. Extract project requirements.
+5. Identify missing information.
+6. Establish engineering parameters.
+7. Generate a project-specific execution plan.
+8. Select suitable engineering tools.
+9. Generate parametric CAD geometry.
+10. Perform supported engineering calculations.
+11. Execute available simulations.
+12. Detect design conflicts.
+13. Optimize designs against defined objectives.
+14. Validate deliverables.
+15. Generate technical documentation.
+16. Export editable project files.
+17. Maintain project history and revisions.
+
+The fundamental design philosophy is:
+
+THE USER DEFINES WHAT TO ENGINEER. THE APPLICATION DETERMINES HOW TO ENGINEER IT.
+
+No predefined engineering category should limit the user's ability to submit a new assignment.
+
+## 3. COMPLETE SOURCE CODE AUDIT
+
+Before making changes, extract and inspect every file in the supplied ZIP.
+
+Pay particular attention to the following existing architecture:
+
+Frontend:
+- src/App.tsx
+- src/components/NewProjectModal.tsx
+- src/components/CADViewport3D.tsx
+- src/components/AssemblyAndParametersPanel.tsx
+- src/components/CalculationsPanel.tsx
+- src/components/SimulationsPanel.tsx
+- src/components/ManufacturingPanel.tsx
+- src/components/StandardsAndRevisionsPanel.tsx
+- src/components/EngineeringAssistantPanel.tsx
+- src/components/AdminPanel.tsx
+- src/store/useWorkspaceStore.ts
+- src/lib/api.ts
+- src/types/engineering.ts
+
+Backend:
+- server.ts
+- server/db.ts
+- server/services/materialLibrary.ts
+- server/services/mechanicalCalculationService.ts
+- server/services/cadGenerationService.ts
+- server/services/assemblyInterferenceService.ts
+- server/services/simulationService.ts
+- server/services/standardsService.ts
+- server/services/manufacturingService.ts
+- server/services/optimizationService.ts
+- server/services/aiOrchestrationService.ts
+- server/services/workflowOrchestrator.ts
+- server/tests/engineering.test.ts
+
+Inspect package.json, configuration, dependencies, API contracts, database structures, authentication and deployment assumptions.
+
+### Existing restrictions that MUST be removed
+
+The current src/types/engineering.ts contains a restrictive DomainType enumeration:
+
+- gearbox_reducer
+- cantilever_bracket
+- pressure_vessel
+- heat_exchanger
+
+The NewProjectModal.tsx contains a mandatory Mechanical Domain selection and preset project briefs.
+
+The aiOrchestrationService.ts uses a fixed four-domain classification schema and defaults unknown classifications to gearbox_reducer.
+
+The mechanicalCalculationService.ts contains domain-specific calculation logic.
+
+The cadGenerationService.ts uses specialized geometry generation paths.
+
+The simulationService.ts and optimizationService.ts contain existing domain-specific capabilities.
+
+The workflowOrchestrator.ts implements a predominantly mechanical engineering workflow.
+
+Refactor these restrictions without destroying the existing implementations.
+
+Keep the four existing engineering domains working as backward-compatible specialized engineering modules.
+
+Never classify an unknown project as a gearbox simply because the AI cannot identify it.
+
+## 4. UNIVERSAL PROJECT INTAKE SYSTEM
+
+Completely redesign the project creation experience.
+
+Remove the requirement to select a predefined Mechanical Domain.
+
+Create a universal engineering assignment workspace.
+
+### Supported input methods
+
+Allow users to submit:
+
+- Natural-language engineering descriptions.
+- Detailed engineering specifications.
+- Technical drawings.
+- Hand sketches.
+- Photographs.
+- PDF documents.
+- DOCX documents.
+- Excel spreadsheets.
+- CSV files.
+- JSON specifications.
+- DXF files.
+- DWG files where supported.
+- STEP files.
+- IGES files.
+- STL files.
+- OBJ files.
+- Existing CAD assemblies.
+- Multiple supporting attachments.
+
+Implement document extraction, OCR where needed, dimensional interpretation, image understanding and structured requirement extraction.
+
+Validate all uploaded content.
+
+### Project intake interface
+
+Include:
+
+- Project name.
+- Project description.
+- Engineering objectives.
+- File attachment area.
+- Supporting technical documents.
+- Optional project constraints.
+- Optional preferred engineering standards.
+- Optional material preferences.
+- Optional manufacturing requirements.
+- AI project interpretation.
+- Automatically discovered disciplines.
+- Extracted engineering parameters.
+- Missing-information register.
+- Proposed execution plan.
+- Available engineering capabilities.
+- Project launch button.
+
+Allow users to proceed with partial requirements when appropriate, while identifying assumptions and unresolved information.
+
+## 5. UNIVERSAL ENGINEERING DISCIPLINE DISCOVERY
+
+Develop an extensible engineering classification and ontology system.
+
+The platform must recognize and support the following disciplines:
+
+### Mechanical and manufacturing
+- Mechanical engineering.
+- Machine design.
+- Manufacturing engineering.
+- Product design.
+- Industrial equipment.
+- Power transmission.
+- Thermal engineering.
+- Fluid mechanics.
+- Materials engineering.
+- Tribology.
+- Mechatronics.
+
+### Civil and built environment
+- Civil engineering.
+- Structural engineering.
+- Architectural engineering.
+- Geotechnical engineering.
+- Transportation engineering.
+- Hydraulic engineering.
+- Water resources engineering.
+- Construction engineering.
+- Building services engineering.
+- Infrastructure engineering.
+
+### Electrical and electronics
+- Electrical engineering.
+- Power systems.
+- Electronics engineering.
+- PCB design.
+- Embedded systems.
+- Telecommunications.
+- Instrumentation.
+- Control engineering.
+- Electrical machines.
+
+### Advanced engineering
+- Aerospace engineering.
+- Aerodynamics.
+- Automotive engineering.
+- Marine engineering.
+- Naval architecture.
+- Robotics.
+- Biomedical engineering.
+- Chemical engineering.
+- Petroleum engineering.
+- Process engineering.
+- Agricultural engineering.
+- Environmental engineering.
+- Renewable energy.
+- Nuclear engineering.
+- Mining engineering.
+- Systems engineering.
+- Computer engineering.
+
+This list must not be treated as exhaustive.
+
+Allow new engineering disciplines and specialized project categories to be registered dynamically.
+
+### Multidisciplinary intelligence
+
+A project may activate multiple disciplines simultaneously.
+
+Examples:
+
+An aircraft may require aerospace, mechanical, structural, materials, electrical, propulsion and control engineering.
+
+A hospital may require architectural, civil, structural, electrical, mechanical, HVAC, plumbing, fire protection and biomedical engineering.
+
+An automated factory may require industrial, mechanical, structural, electrical, robotics, automation, environmental and architectural engineering.
+
+Create a discipline dependency graph to establish relationships between different engineering activities.
+
+## 6. UNIVERSAL ENGINEERING INTELLIGENCE ENGINE
+
+Develop a central AI engineering intelligence service.
+
+It must perform:
+
+- Assignment interpretation.
+- Project classification.
+- Discipline discovery.
+- Requirement extraction.
+- Engineering decomposition.
+- Constraint identification.
+- Parameter generation.
+- Design methodology selection.
+- Tool selection.
+- Workflow generation.
+- Risk identification.
+- Standards identification.
+- Missing information detection.
+- Deliverable planning.
+
+Implement structured AI responses with schema validation.
+
+Do not rely on free-form AI responses for critical numerical calculations.
+
+Use deterministic engineering services for calculations whenever possible.
+
+Distinguish between:
+
+- User-provided data.
+- AI-inferred information.
+- Preliminary assumptions.
+- Calculated values.
+- Simulation-derived values.
+- Independently verified results.
+
+Maintain provenance for every important engineering value.
+
+If a project requires information that has not been supplied, request clarification or record a clearly labelled assumption.
+
+Never invent verified material properties, design loads, safety factors or simulation results.
+
+## 7. UNIVERSAL PARAMETRIC CAD ENGINE
+
+Transform cadGenerationService.ts into an extensible parametric geometry framework.
+
+Create reusable geometry operations:
+
+- Extrusion.
+- Revolution.
+- Sweep.
+- Loft.
+- Boolean union.
+- Boolean subtraction.
+- Boolean intersection.
+- Fillets.
+- Chamfers.
+- Shells.
+- Holes.
+- Threads.
+- Patterns.
+- Linear arrays.
+- Circular arrays.
+- Surface generation.
+- Mesh generation.
+- Sketch constraints.
+- Reference planes.
+- Coordinate transformations.
+- Assembly constraints.
+- Geometric dependencies.
+
+Support:
+
+- Parametric sketches.
+- 2D profiles.
+- 3D solids.
+- Surface modelling.
+- Mesh modelling.
+- Feature history.
+- Configurations.
+- Component instances.
+- Assembly hierarchies.
+- Exploded views.
+- Material assignments.
+- Component metadata.
+- Model revisions.
+
+### Specialized geometry plugins
+
+Retain and register the existing generators for:
+
+- Gearboxes.
+- Cantilever brackets.
+- Pressure vessels.
+- Heat exchangers.
+
+Create an architecture for future specialized generators for:
+
+- Buildings.
+- Bridges.
+- Vehicles.
+- Aircraft.
+- Ships.
+- Turbines.
+- Robots.
+- Production lines.
+- Electronic enclosures.
+- Piping systems.
+- Infrastructure.
+- Industrial plants.
+- Agricultural machinery.
+
+Support generic geometry generation for unfamiliar projects using validated parametric primitives.
+
+A generic primitive-based model must never be misrepresented as a complete engineering design.
+
+## 8. CAD FILE IMPORT AND EXPORT
+
+Create a robust CAD interoperability layer.
+
+Support appropriate file formats, including:
+
+- STEP.
+- IGES.
+- STL.
+- OBJ.
+- DXF.
+- DWG where an appropriate licensed or compatible engine is available.
+- Native application project files.
+- PDF technical drawings.
+- SVG drawings where appropriate.
+- JSON geometry specifications.
+
+Preserve geometry, dimensions, component identities and metadata wherever the format supports them.
+
+Implement file validation before import and after export.
+
+Never generate an export file that is merely a renamed placeholder.
+
+Use genuine CAD kernels and conversion engines where required.
+
+Potential integration options include FreeCAD, Open CASCADE and suitable format conversion libraries.
+
+## 9. ADVANCED ASSEMBLY ENGINE
+
+Create a universal assembly management system.
+
+Support:
+
+- Component insertion.
+- Component hierarchy.
+- Fixed constraints.
+- Revolute joints.
+- Slider joints.
+- Cylindrical joints.
+- Ball joints.
+- Gear relationships.
+- Belt and pulley relationships.
+- Linkages.
+- Motion constraints.
+- Degrees-of-freedom analysis.
+- Collision detection.
+- Interference analysis.
+- Assembly validation.
+- Exploded assemblies.
+
+Generate assembly trees, component schedules and assembly drawings.
+
+Maintain stable component identifiers across revisions.
+
+## 10. UNIVERSAL ENGINEERING CALCULATION FRAMEWORK
+
+Refactor mechanicalCalculationService.ts into an extensible calculation framework.
+
+Implement:
+
+- Typed engineering parameters.
+- SI and Imperial units.
+- Dimensional analysis.
+- Unit conversion.
+- Material properties.
+- Boundary conditions.
+- Load cases.
+- Engineering equations.
+- Calculation dependencies.
+- Tolerance analysis.
+- Sensitivity analysis.
+- Uncertainty analysis.
+- Safety factors.
+- Design constraints.
+
+Create independent calculation modules for each engineering discipline.
+
+Each calculation must provide:
+
+- Unique identifier.
+- Discipline.
+- Calculation method.
+- Governing equations.
+- Input values.
+- Input units.
+- Assumptions.
+- Calculated results.
+- Output units.
+- Allowable limits.
+- Verification status.
+- Source references.
+- Provenance.
+
+Include calculation validation and numerical error handling.
+
+## 11. ADVANCED SIMULATION ENGINE
+
+Transform simulationService.ts into a simulation adapter framework.
+
+Support the following analysis categories where suitable solvers are available:
+
+### Structural
+- Linear static analysis.
+- Nonlinear analysis.
+- Stress analysis.
+- Strain analysis.
+- Deflection.
+- Modal analysis.
+- Buckling.
+- Fatigue.
+- Thermal stress.
+- Contact analysis.
+
+### Fluid and thermal
+- Computational fluid dynamics.
+- Fluid flow.
+- Pressure distribution.
+- Heat transfer.
+- Thermal distribution.
+- Convection.
+- Conduction.
+- Turbulence modelling where supported.
+
+### Mechanical
+- Motion simulation.
+- Multibody dynamics.
+- Vibration.
+- Kinematics.
+- Dynamic loading.
+- Mechanism analysis.
+
+### Electrical and electromagnetic
+- Circuit simulation.
+- Electrical power analysis.
+- Electromagnetic analysis where supported.
+
+### Industrial
+- Manufacturing simulation.
+- Process simulation.
+- Production flow analysis.
+- Equipment utilization.
+- System performance analysis.
+
+Potential solver integrations include:
+
+- CalculiX.
+- Code_Aster.
+- OpenFOAM.
+- Elmer.
+- Other appropriate engineering simulation engines.
+
+Build adapters for input generation, job submission, progress tracking, solver execution, result extraction and validation.
+
+The application must report whether a simulation was actually executed.
+
+Do not substitute AI-generated predictions for real solver results.
+
+## 12. ADVANCED OPTIMIZATION ENGINE
+
+Extend optimizationService.ts into a generic multi-objective optimization framework.
+
+Support:
+
+- Weight reduction.
+- Cost reduction.
+- Strength improvement.
+- Performance improvement.
+- Energy efficiency.
+- Material optimization.
+- Geometry optimization.
+- Thermal optimization.
+- Manufacturing optimization.
+- Design space exploration.
+- Sensitivity analysis.
+- Multi-objective optimization.
+
+Implement configurable objective functions, constraints, bounds and optimization algorithms.
+
+Potential methods include:
+
+- Gradient-based optimization.
+- Genetic algorithms.
+- Particle swarm optimization.
+- Bayesian optimization.
+- Parameter sweeps.
+
+Maintain a complete record of initial conditions, iterations, constraints, results and selected solutions.
+
+Never silently optimize away mandatory safety constraints.
+
+## 13. UNIVERSAL BIM AND BUILDING DESIGN MODULE
+
+Add specialized support for building and infrastructure projects.
+
+Include:
+
+- Architectural floor plans.
+- Elevations.
+- Sections.
+- Structural framing.
+- Foundations.
+- Reinforcement details.
+- Building services.
+- HVAC.
+- Electrical systems.
+- Plumbing.
+- Fire protection.
+- Site development.
+- Road layouts.
+- Drainage.
+- Construction schedules.
+- Material schedules.
+- Quantity take-offs.
+- BIM metadata.
+
+Support IFC interoperability where appropriate.
+
+Implement clash detection between structural, architectural and MEP elements.
+
+Do not claim full BIM authoring or IFC compliance unless the implementation genuinely supports it.
+
+## 14. ADVANCED MANUFACTURING ENGINE
+
+Extend manufacturingService.ts.
+
+Support:
+
+- CNC manufacturing documentation.
+- Machining operations.
+- Sheet metal design.
+- Welding details.
+- Fabrication drawings.
+- Assembly instructions.
+- Manufacturing tolerances.
+- Surface finish specifications.
+- Material selection.
+- Cutting lists.
+- Bill of materials.
+- Production planning.
+- Process documentation.
+- Quality inspection plans.
+
+Support manufacturing feasibility analysis.
+
+Generate manufacturing documentation based on actual project geometry and specifications.
+
+## 15. ADVANCED MATERIAL LIBRARY
+
+Extend materialLibrary.ts.
+
+Support material families:
+
+- Metals.
+- Polymers.
+- Ceramics.
+- Composites.
+- Elastomers.
+- Timber.
+- Concrete.
+- Glass.
+- Electronic materials.
+
+Store appropriate properties such as:
+
+- Density.
+- Young's modulus.
+- Poisson's ratio.
+- Yield strength.
+- Ultimate strength.
+- Thermal conductivity.
+- Heat capacity.
+- Coefficient of thermal expansion.
+- Corrosion characteristics.
+- Hardness.
+- Manufacturing compatibility.
+
+Track material sources and property verification status.
+
+Do not invent material data.
+
+Allow users to register custom materials.
+
+## 16. ENGINEERING STANDARDS AND COMPLIANCE
+
+Extend standardsService.ts into an extensible standards registry.
+
+Support relevant frameworks such as:
+
+- ISO.
+- ASME.
+- ASTM.
+- ANSI.
+- AISC.
+- Eurocodes.
+- IEC.
+- IEEE.
+- API.
+- AWS.
+- NFPA.
+- Applicable national engineering and building regulations.
+
+Include:
+
+- Standard identifier.
+- Edition.
+- Applicability.
+- Engineering discipline.
+- Referenced requirements.
+- Verification method.
+- Evidence.
+- Compliance status.
+
+Distinguish between preliminary checks, automated checks and professionally verified compliance.
+
+Never claim certification without appropriate evidence and review.
+
+## 17. ADVANCED CLASH DETECTION AND DESIGN VALIDATION
+
+Extend assemblyInterferenceService.ts.
+
+Implement:
+
+- Geometric intersection detection.
+- Clearance checks.
+- Component collision detection.
+- Assembly constraint validation.
+- Dimensional consistency.
+- Coordinate system validation.
+- Missing geometry detection.
+- Invalid solids detection.
+- Component overlap detection.
+- Access and maintenance clearance checks.
+
+For multidisciplinary projects, support clash detection across architecture, structural, mechanical, electrical and plumbing systems.
+
+Generate a clash register containing:
+
+- Clash identifier.
+- Component identifiers.
+- Location.
+- Severity.
+- Affected disciplines.
+- Proposed resolution.
+- Resolution status.
+- Verification evidence.
+
+Do not automatically alter approved geometry without recording the modification.
+
+## 18. UNIVERSAL WORKFLOW ORCHESTRATOR
+
+Completely refactor workflowOrchestrator.ts.
+
+Create a dynamic workflow engine.
+
+Each project must receive an execution plan based on its actual requirements.
+
+Support:
+
+- Conditional execution.
+- Parallel processing.
+- Task dependencies.
+- Checkpoints.
+- Retries.
+- Cancellation.
+- Recovery.
+- Resumable jobs.
+- Progress tracking.
+- Execution logs.
+- Resource monitoring.
+- Failure reporting.
+
+Separate project interpretation from engineering execution.
+
+The AI determines what needs to happen.
+
+The registered engineering modules determine what operations can actually be performed.
+
+The workflow engine coordinates those operations.
+
+No fixed gearbox workflow should be imposed on unrelated engineering projects.
+
+## 19. UNIVERSAL PLUGIN ECOSYSTEM
+
+Build a modular plugin registration architecture.
+
+Each plugin must define:
+
+- Plugin ID.
+- Plugin name.
+- Version.
+- Discipline.
+- Capabilities.
+- Input schema.
+- Output schema.
+- Dependencies.
+- Supported operations.
+- CAD generators.
+- Calculation methods.
+- Simulation adapters.
+- Validation methods.
+- Required engines.
+- Resource requirements.
+- Execution permissions.
+
+Allow new plugins to be registered without rewriting the core platform.
+
+Include:
+
+- Plugin discovery.
+- Plugin registration.
+- Version compatibility.
+- Dependency resolution.
+- Plugin activation.
+- Plugin deactivation.
+- Execution isolation.
+- Plugin health checks.
+- Plugin error handling.
+
+Design the architecture so future engineering disciplines can be introduced independently.
+
+## 20. UNIVERSAL USER INTERFACE
+
+Transform the application into a professional engineering workspace.
+
+Preserve the existing visual identity where practical, but improve usability and functionality.
+
+### Main workspace
+
+Include:
+
+- Project dashboard.
+- New universal project workspace.
+- AI engineering assistant.
+- CAD viewport.
+- 2D drawing workspace.
+- Assembly explorer.
+- Engineering parameters.
+- Calculations dashboard.
+- Simulation dashboard.
+- Optimization dashboard.
+- Manufacturing workspace.
+- BIM coordination workspace.
+- Standards and compliance.
+- Revision management.
+- File management.
+- Export center.
+- Workflow monitoring.
+
+### New project experience
+
+The project creation page must no longer force the user to select one of four mechanical domains.
+
+Instead, present a universal assignment editor.
+
+The user should be able to submit a project description and attachments immediately.
+
+After submission, display:
+
+1. AI interpretation.
+2. Project category.
+3. Discovered disciplines.
+4. Extracted requirements.
+5. Missing information.
+6. Proposed engineering methodology.
+7. Available tools.
+8. Execution plan.
+9. Expected deliverables.
+
+Allow the user to review and approve the execution plan before launching complex engineering jobs.
+
+## 21. ADVANCED PROJECT MANAGEMENT
+
+Implement:
+
+- Multiple engineering projects.
+- Project workspaces.
+- Project ownership.
+- Project collaboration.
+- Revision history.
+- Version comparison.
+- Design approvals.
+- Engineering task assignments.
+- Project comments.
+- Activity logs.
+- Deliverable tracking.
+- Execution status.
+- Archived projects.
+
+Preserve existing project records.
+
+## 22. DATABASE AND MIGRATION
+
+Inspect the current database implementation before changing it.
+
+Introduce a backward-compatible database architecture.
+
+Add appropriate entities for:
+
+- Projects.
+- Project specifications.
+- Engineering disciplines.
+- Engineering requirements.
+- Parameters.
+- Design constraints.
+- Plugin registry.
+- Plugin versions.
+- Workflow definitions.
+- Workflow executions.
+- Workflow tasks.
+- CAD models.
+- Geometry features.
+- Assemblies.
+- Components.
+- Calculations.
+- Simulation jobs.
+- Simulation results.
+- Optimization runs.
+- Material records.
+- Standards.
+- Compliance checks.
+- Clash records.
+- Attachments.
+- Deliverables.
+- Revisions.
+- Validation evidence.
+- Execution provenance.
+
+Replace restrictive domain fields with extensible classification metadata.
+
+Maintain compatibility with legacy project records.
+
+Implement:
+
+- Database migrations.
+- Migration validation.
+- Rollback procedures.
+- Data integrity checks.
+- Indexing.
+- Referential integrity.
+- Backup and restoration.
+
+Never delete existing user data during migration.
+
+## 23. SECURITY AND ACCESS CONTROL
+
+Implement:
+
+- Secure authentication.
+- Role-based access control.
+- Project-level permissions.
+- Secure file uploads.
+- File type validation.
+- File size limits.
+- Malware scanning integration where available.
+- API validation.
+- Rate limiting.
+- Secure session management.
+- Secrets management.
+- Audit logging.
+- Plugin isolation.
+- Sandboxed execution.
+- Resource limits.
+- Execution timeouts.
+- Protection against malicious uploaded CAD files and scripts.
+
+Never execute arbitrary uploaded code in the main application process.
+
+Never expose API keys or secrets in frontend code.
+
+## 24. CLOUD DEPLOYMENT AND SCALABILITY
+
+Prepare the application for reliable cloud deployment.
+
+Implement:
+
+- Production build configuration.
+- Cloud-compatible database.
+- Persistent object storage.
+- Background job queues.
+- Worker processes.
+- Asynchronous processing.
+- Simulation job management.
+- Job monitoring.
+- Execution checkpoints.
+- Retry handling.
+- Resource quotas.
+- Structured logging.
+- Error monitoring.
+- Health checks.
+- Automated backups.
+- Recovery procedures.
+
+Use Docker where appropriate.
+
+Separate the frontend, API server, background workers and heavy engineering computation services where necessary.
+
+Never run expensive FEA or CFD jobs directly inside normal web request handlers.
+
+Provide:
+
+- Production environment template.
+- Deployment documentation.
+- Database setup instructions.
+- Storage configuration.
+- Worker configuration.
+- Monitoring configuration.
+- Rollback instructions.
+
+## 25. PERFORMANCE AND RELIABILITY
+
+Optimize:
+
+- Large CAD model rendering.
+- Geometry processing.
+- Assembly loading.
+- File uploads.
+- Document extraction.
+- AI request handling.
+- Simulation orchestration.
+- Background job execution.
+- Database queries.
+
+Support large engineering assemblies through appropriate model organization, progressive loading and viewport optimization.
+
+Implement graceful failure handling.
+
+Ensure one failed engineering plugin does not crash the entire platform.
+
+## 26. AUTOMATED TESTING
+
+Create a comprehensive testing framework.
+
+Test the following project types:
+
+1. Mechanical gearbox.
+2. Cantilever bracket.
+3. Pressure vessel.
+4. Heat exchanger.
+5. Residential building.
+6. Industrial processing facility.
+7. Reinforced concrete bridge.
+8. Structural steel warehouse.
+9. Solar power installation.
+10. Electric vehicle chassis.
+11. Robotic manipulator.
+12. Aircraft wing.
+13. Marine vessel.
+14. Water treatment plant.
+15. Industrial piping network.
+16. Electronic enclosure.
+17. Wind turbine.
+18. Hydraulic system.
+19. Agricultural processing machine.
+20. A previously unseen engineering assignment.
+
+For each project, test:
+
+- Intake.
+- Interpretation.
+- Classification.
+- Discipline discovery.
+- Requirements extraction.
+- Missing information detection.
+- Workflow generation.
+- CAD generation.
+- Calculation selection.
+- Simulation availability.
+- Validation.
+- Export.
+- Revision management.
+- Error handling.
+
+Where a specialized engine is unavailable, verify that the application correctly reports the limitation rather than fabricating successful execution.
+
+Include:
+
+- Unit tests.
+- Integration tests.
+- API tests.
+- Database migration tests.
+- CAD geometry tests.
+- Regression tests.
+- Security tests.
+- Performance tests.
+- End-to-end workflow tests.
+
+All existing functionality must pass regression testing.
+
+## 27. UNIVERSAL ENGINEERING ACCEPTANCE TESTS
+
+The application will not be accepted merely because it displays a list of engineering disciplines.
+
+It must demonstrate actual execution.
+
+### Test A: Unfamiliar project
+
+Submit an engineering project that does not exist in the predefined generators.
+
+Expected:
+- Correct interpretation.
+- Appropriate discipline discovery.
+- Project-specific workflow.
+- Missing information identification.
+- Supported geometry generation.
+- Honest capability reporting.
+
+### Test B: Multidisciplinary project
+
+Submit a large industrial factory assignment.
+
+Expected:
+- Multiple disciplines discovered.
+- Coordinated project workflow.
+- Appropriate CAD modules.
+- Cross-disciplinary validation.
+- Consolidated deliverables.
+
+### Test C: Existing mechanical project
+
+Submit a gearbox assignment.
+
+Expected:
+- Existing gearbox functionality preserved.
+- Existing calculations remain operational.
+- CAD generation remains operational.
+- Simulation and optimization functionality remains available.
+
+### Test D: Architectural project
+
+Submit a multistorey building assignment.
+
+Expected:
+- Architectural and structural disciplines identified.
+- Floor plan and elevation workflow.
+- Building services workflow where supported.
+- BIM export where supported.
+
+### Test E: Electronics project
+
+Submit an electronic control board assignment.
+
+Expected:
+- Electronics discipline discovered.
+- Circuit or PCB design capabilities identified.
+- Unsupported operations clearly reported.
+
+### Test F: Revision test
+
+Modify an existing engineering design.
+
+Expected:
+- Previous revision preserved.
+- Updated geometry recorded.
+- Dependent calculations identified.
+- Affected drawings identified.
+- Revision comparison generated.
+
+## 28. ENGINEERING VALIDATION AND SAFETY
+
+Establish strict engineering validation rules.
+
+The application must distinguish between:
+
+- Conceptual design.
+- Preliminary design.
+- Calculated design.
+- Simulated design.
+- Validated design.
+- Approved design.
+
+Do not automatically certify designs as safe for construction, manufacture, operation or human use.
+
+Engineering calculations must be reproducible.
+
+Simulation results must be traceable to actual solver executions.
+
+Material properties must have sources.
+
+Standards compliance must have evidence.
+
+Safety-critical projects must identify where independent professional review is required.
+
+## 29. IMPLEMENTATION PHASES
+
+Execute the complete upgrade in the following controlled phases.
+
+PHASE 1: Complete source code audit and baseline testing.
+
+PHASE 2: Remove hardcoded engineering domain restrictions.
+
+PHASE 3: Implement universal project intake and AI interpretation.
+
+PHASE 4: Build dynamic engineering discipline discovery.
+
+PHASE 5: Build the universal workflow orchestration engine.
+
+PHASE 6: Implement extensible parametric CAD architecture.
+
+PHASE 7: Implement universal calculations and engineering parameter management.
+
+PHASE 8: Upgrade simulation and optimization infrastructure.
+
+PHASE 9: Implement the plugin ecosystem.
+
+PHASE 10: Upgrade BIM, manufacturing, material and standards modules.
+
+PHASE 11: Upgrade the frontend and project management experience.
+
+PHASE 12: Implement database migrations and security improvements.
+
+PHASE 13: Implement cloud infrastructure and background processing.
+
+PHASE 14: Execute regression, integration, performance and security tests.
+
+PHASE 15: Run the universal engineering benchmark suite.
+
+PHASE 16: Prepare final documentation and production deployment package.
+
+At the end of each phase:
+
+- Run relevant tests.
+- Fix regressions.
+- Save a working checkpoint.
+- Record completed work.
+- Record outstanding limitations.
+
+Do not proceed by accumulating unresolved failures.
+
+## 30. REQUIRED FINAL DELIVERABLES
+
+Produce:
+
+1. Complete upgraded source code.
+2. Updated frontend.
+3. Updated backend.
+4. Universal project intake engine.
+5. Universal AI engineering intelligence.
+6. Dynamic discipline discovery.
+7. Universal workflow orchestrator.
+8. Parametric CAD framework.
+9. CAD import/export infrastructure.
+10. Assembly engine.
+11. Engineering calculation framework.
+12. Simulation adapter framework.
+13. Optimization engine.
+14. BIM and building design capabilities.
+15. Manufacturing engine.
+16. Material library improvements.
+17. Standards registry.
+18. Clash detection improvements.
+19. Plugin ecosystem.
+20. Database migrations.
+21. Security improvements.
+22. Cloud deployment configuration.
+23. Automated test suite.
+24. API documentation.
+25. Architecture documentation.
+26. User documentation.
+27. Implementation report.
+28. Complete updated ZIP archive.
+
+The final ZIP must include all necessary source files and configuration templates, excluding secrets, credentials, generated temporary files and unnecessary dependency caches.
+
+## 31. FINAL EXECUTION INSTRUCTIONS
+
+You have authorization to inspect, modify, refactor, create and test the supplied application source code.
+
+Do not stop after the planning stage.
+
+Do not return a list of suggested changes instead of implementation.
+
+Do not rebuild the application from scratch unless technically unavoidable.
+
+Preserve existing working capabilities.
+
+Do not replace actual engineering functions with decorative interface elements.
+
+Do not create fake calculations, fake simulation results, fake CAD files or fake exports.
+
+Do not hardcode another restrictive collection of project types as a substitute for universal engineering architecture.
+
+If a capability requires an external solver, plugin, commercial license, API key or additional infrastructure, implement the integration interface and clearly document the dependency.
+
+Do not claim that an unavailable external engine has been installed or executed.
+
+Do not claim full engineering support when only conceptual geometry generation exists.
+
+Make all limitations visible to the user.
+
+## 32. DEFINITION OF COMPLETE SUCCESS
+
+The transformation is successful when a user can open Kinetix Engineering Studio, submit an engineering project that has never been included in its predefined templates, attach supporting documents, and receive an intelligently generated engineering execution plan.
+
+The application must discover the required disciplines dynamically.
+
+It must execute all operations supported by its installed engineering capabilities.
+
+It must generate genuine CAD geometry and technical documentation where supported.
+
+It must execute actual calculations and simulations through appropriate validated methods.
+
+It must identify unsupported operations honestly.
+
+It must preserve project history and existing functionality.
+
+It must be capable of expanding through independently registered engineering plugins without redesigning the central architecture.
+
+The ultimate objective is to create a universal engineering environment rather than a collection of unrelated CAD templates.
+
+BEGIN THE COMPLETE IMPLEMENTATION NOW.
+
+Inspect the supplied ZIP, establish the baseline, execute every implementation phase, run the acceptance tests and deliver the complete upgraded application as a new ZIP archive.
